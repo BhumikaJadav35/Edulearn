@@ -1,0 +1,484 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            box-shadow: 0px 2px 6px;
+            padding: 12px 7%;
+            position: sticky;
+            top: 0px;
+            background-color: white;
+            width: 100%;
+        }
+        header p{
+            color: white;
+            background-color:  rebeccapurple;
+            padding: 14px;
+            width: 140px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            /* margin: 20px; */
+            /* gap: 50px; */
+            color: black;
+        }
+        nav a:hover{
+            color: purple;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            /* gap: 40px; */
+            font-size: 20px;
+
+        }
+
+        button {
+            color: white;
+            background-color: rebeccapurple;
+            border: none;
+            border-radius: 5px;
+            padding: 10px;
+            width: 100px;
+        }
+        header button:hover{
+             background-color: rgb(4, 4, 61);
+        }
+
+        /* HEADER END */
+
+        /* HERO START */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: lavender;
+            padding: 70px 7%;
+
+
+        }
+
+        .hero img {
+            height: auto;
+            border-radius: 15px;
+            width: 100%;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.3;
+        }
+
+        .hero p {
+            color: rgb(71, 69, 69);
+            font-size: 18px;
+            line-height: 1.3;
+        }
+
+        .future {
+            color: rebeccapurple;
+        }
+
+        .hero-content {
+            width: 51%;
+        }
+
+        .hero-img {
+            width: 40%;
+        }
+        .hero button{
+            width: 140px;
+        }
+        .hero button:hover{
+             background-color: rgb(4, 4, 61);
+        }
+
+        /* HERO END */
+
+        /* FEATURE START  */
+        .feature {
+            display: flex;
+            justify-content: space-around;
+            background-color: white;
+            padding: 20px;
+        }
+
+        .feature h3 {
+            color: rebeccapurple;
+            font-size: 22px;
+            margin: 10px;
+
+        }
+
+        .feature h6 {
+            font-size: 15px;
+            text-align: center;
+
+        }
+
+        /* FEATURE END  */
+
+        /* POPULAR START  */
+        .popular {
+            background-color: rgb(247, 247, 248);
+            padding: 70px 7%;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 30px;
+
+
+        }
+        .popular a:hover{
+            color: purple;
+        }
+        .popular h2{
+            font-size: 30px;
+        }
+
+        .container {
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+
+        }
+
+        .card {
+            width: 33%;
+            box-shadow: 0 1px 4px;
+            background-color: white;
+            border-radius: 7px;
+            overflow: hidden;
+
+        }
+
+        .popular img {
+            width: 100%;
+            height: 200px;
+            object-fit: fill;
+
+        }
+
+        .popular .content {
+            padding: 20px;
+        }
+
+        .popular p {
+            color: rgb(71, 69, 69);
+            line-height: 1.5;
+        }
+
+        .price {
+            color: rebeccapurple;
+            font-weight: 600;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* POPULAR END  */
+        /* WHY CHOOSE US START */
+        .whychooseus {
+            background-color: lavender;
+            padding: 50px 7%;
+
+        }
+        .whychooseus h2{
+            font-size: 30px;
+        }
+
+        .page5 {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+
+        }
+
+        .box {
+            background-color: white;
+            text-align: center;
+            width: 33%;
+            /* height: 125px; */
+            padding: 20px;
+            border-radius: 7px;
+
+        }
+
+        .page5 h3 {
+            color: rebeccapurple;
+        }
+
+        /* WHY CHOOSE US ENDS */
+
+        /* TALK START  */
+        .talk {
+            padding: 70px 7%;
+
+        }
+
+        .talk-container {
+            /* height: 500px; */
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .letstalk {
+            background-color: rebeccapurple;
+            color: white;
+            width: 35%;
+            height: 550px;
+            padding: 30px;
+            border-radius: 7px;
+        }
+
+        .letstalk p {
+            line-height: 1.6;
+        }
+        .talk h2{
+            font-size: 30px;
+        }
+
+        .letstalk h3 {
+            font-size: 28px;
+        }
+
+        .contact-form {
+            background-color: aliceblue;
+            padding: 30px;
+            width: 65%;
+            border-radius: 8px;
+        }
+
+        .form-group input {
+            width: 100%;
+        }
+
+        .form-group {
+            width: 100%;
+        }
+
+        .form-continer label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+
+        }
+
+        .form-continer {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+
+        }
+
+        .form-continer input {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid gray;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 15px;
+            padding-bottom: 67px;
+            border-radius: 8px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 15px;
+            border-radius: 6px;
+
+        }
+
+        .talk button {
+            width: 180px;
+            padding: 15px;
+            background-color: rebeccapurple;
+            font-size: 17px;
+        }
+        .talk button:hover{
+            background-color: rgb(4, 4, 61);
+        }
+
+        /* TALK END  */
+
+        /* FOOTER START  */
+        footer {
+            background-color: rgb(32, 30, 30);
+            padding: 70px 7%;
+        }
+
+        .footer {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            /* display: flex; */
+            gap: 30px;
+            /* padding: 70px; */
+            color: white;
+            justify-content: center;
+        }
+
+        footer h3 {
+            color: rebeccapurple;
+            background-color: white;
+            padding: 14px;
+            width: 130px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        footer h4 {
+            font-size: 20px;
+        }
+
+        footer p,
+        span {
+            line-height: 2.3;
+            color: rgb(160, 172, 182);
+        }
+
+        .footer-line span {
+            margin-left: 20px;
+        }
+
+        footer a {
+            color: rgb(160, 172, 182);
+        }
+
+        .footer-line {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #bbb;
+            padding-top: 7px;
+        }
+        footer a:hover{
+            color: purple;
+        }
+
+        /* FOOTER END  */
+
+
+
+        /* Responsive css */
+        @media(max-width:768px) {
+
+            header {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .hero {
+                flex-direction: column;
+                gap: 30px;
+                padding: 40px 7%;
+            }
+
+            .hero-content {
+                width: 100%;
+            }
+
+            .hero-img {
+                width: 100%;
+            }
+
+            .hero h1 {
+                font-size: 33px;
+                line-height: 0.6;
+            }
+
+            .feature {
+                flex-direction: column;
+                align-items: center;
+                gap: 23px;
+            }
+
+            .feature h3 {
+                font-size: 22px;
+            }
+
+            .feature h6 {
+                font-size: 16px;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .card {
+                width: 100%;
+            }
+
+            .page5 {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .talk-container {
+                align-items: center;
+                flex-direction: column;
+            }
+
+            .letstalk {
+                width: 100%;
+                height: auto;
+            }
+
+            .box {
+                width: 100%;
+            }
+
+            .page5 {
+                gap: 15px;
+            }
+
+            .contact-form {
+
+                width: 100%;
+            }
+
+            .form-continer {
+                width: 100%;
+                flex-direction: column;
+            }
+
+            .form-group {
+                width: 100%;
+            }
+
+            .footer {
+            grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-line {
+                flex-direction: column;
+                align-items: start;
+            }
+
+            /* .footer-line p,
+            .footer-line span {
+                display: block;
+            } */
+        }
+         @media(max-width: 575px){
+           .footer{
+            grid-template-columns: 1fr;
+           } 
+         }
